@@ -2,7 +2,7 @@
 
 ### MBA Student | Marketing | Administration & Accounts
 
-📧 **Email:** priyachaurasiya.25k@nshm.edu.in  
+📧 **Email:** priyachaurasiya.25@bhawanipurglobal.edu.in  
 📞 **Phone:** 7080354156  
 🔗 **LinkedIn:** [Priya Chaurasiya](https://linkedin.com/in/priya-chaurasia-25927a2b2)
 
